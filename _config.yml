@@ -1,0 +1,22 @@
+title: 仁斎直指方論 原文
+description: 宋の楊士瀛『仁斎直指方論』（1264）26巻（明・朱崇正の附遺を含む）と『傷寒類書』7巻の原文（電子テキストを四庫本と比べて訂正したもの）と、校異・校訂・挿入の注（全542単位）。訳はまだない
+lang: ja
+has_ja: false
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
