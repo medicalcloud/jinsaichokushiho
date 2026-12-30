@@ -56,7 +56,7 @@ NN/             巻（00 序・提要、01〜26 巻之一〜二十六、27〜33 
 - 『傷寒類書』巻一〜七（挿入31〜37）を、四庫全書文淵閣本（Kanripo の入力）から補った。Wikisource の四庫全書本と全文で比べた。
 - 底本の脱け（芎帰血餘散の薬味と製法・鼈甲生犀散〔題と主治だけで中身がない〕、蠱毒の神咒の本文、人参敗毒散の羌活、脱字など）を、四庫本で補った。
 
-### 訂正（校訂、208か所）
+### 訂正（校訂、211か所）
 
 - 底本の明らかな誤り（字形の似た字、脱字・衍字、薬名・方名・穴名、引用元〔素問・霊枢・金匱要略・東垣の書・和剤局方など〕との不一致）で、四庫本に正しい字があるもの（傷破風→破傷風、黄連鮮毒湯→黄連解毒湯、半夏樸湯→半夏厚朴湯、和済→和剤、甘木→甘草 など）。
 - 決め手のない違い、意味の同じ違いは改めず、校異に記した。
@@ -82,4 +82,4 @@ NN/             巻（00 序・提要、01〜26 巻之一〜二十六、27〜33 
 
 ## English summary
 
-Structured edition of the *Renzhai zhizhi fanglun* (*Renzhai's Direct Guide to Formulas and Discourses*, preface 1264) by Yang Shiying (Song dynasty), with the supplements (*fuyi*) added by Zhu Chongzheng (Ming), based on the Zhongyi jicheng transcription and divided into 542 units. The Siku quanshu abstract, the preface by She Qin (1550) and Yang Shiying's *Shanghan leishu* in 7 juan, which exist only in the Siku quanshu edition, were added from the Kanripo transcription. The text was collated in full against the Siku quanshu (Wenyuange) manuscript edition (Kanripo, Wikisource and Daizhige transcriptions). Textual notes record 208 emendations, 37 supplements and 2315 variants. The printed editions have not yet been checked. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Renzhai zhizhi fanglun* (*Renzhai's Direct Guide to Formulas and Discourses*, preface 1264) by Yang Shiying (Song dynasty), with the supplements (*fuyi*) added by Zhu Chongzheng (Ming), based on the Zhongyi jicheng transcription and divided into 542 units. The Siku quanshu abstract, the preface by She Qin (1550) and Yang Shiying's *Shanghan leishu* in 7 juan, which exist only in the Siku quanshu edition, were added from the Kanripo transcription. The text was collated in full against the Siku quanshu (Wenyuange) manuscript edition (Kanripo, Wikisource and Daizhige transcriptions). Textual notes record 211 emendations, 37 supplements and 2315 variants. The printed editions have not yet been checked. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
