@@ -50,24 +50,28 @@ NN/             巻（00 序・提要、01〜26 巻之一〜二十六、27〜33 
 - 処方の製法の頭の「上為末」などの「上」は、四庫本では「右」で、縦書きの刊本の「右」を近代の横組みの本が「上」に改めたものとみられる。書の全体にわたってそろった改めなので、底本のまま「上」とした。四庫本の「右」は校異に記したものがある。
 - 底本の句読点・段落の切り方・見出し、「右」を「上」にした改めは、電子テキストのもとになった近代の本の編者によるものとみられ、本文の全体に及ぶ（場所を区切って示すことはできない）。
 
-### 底本に足りないところ（挿入、37か所）
+### 底本に足りないところ（挿入、40か所）
 
 - 明の佘鋟の序（嘉靖庚戌〔1550〕。四庫本の署名は「余鋟」）と四庫全書の提要を、楊士瀛の序の後に補った（Kanripo の四庫全書文淵閣本により、Wikisource の四庫全書本で字を確かめた）。
 - 『傷寒類書』巻一〜七（挿入31〜37）を、四庫全書文淵閣本（Kanripo の入力）から補った。Wikisource の四庫全書本と全文で比べた。
 - 底本の脱け（芎帰血餘散の薬味と製法・鼈甲生犀散〔題と主治だけで中身がない〕、蠱毒の神咒の本文、人参敗毒散の羌活、脱字など）を、四庫本で補った。
+- 刊本の画像で、底本にない字句を3か所補った（挿入38〜40。痰熱、見出しの不歇、産後の消血塊方の「五霊脂為末、神麹丸、□朮陳」。最後のものは四庫本にもなく、□は刊本の字がつぶれて読めない所）。
 
-### 訂正（校訂、211か所）
+### 訂正（校訂、239か所）
+
+- 校訂の番号は 1〜243。校7・校109・校186・校211 は、刊本の画像で底本の字が刊本と同じと分かったので外した（欠番。四庫本の字句は校異に記した）。
 
 - 底本の明らかな誤り（字形の似た字、脱字・衍字、薬名・方名・穴名、引用元〔素問・霊枢・金匱要略・東垣の書・和剤局方など〕との不一致）で、四庫本に正しい字があるもの（傷破風→破傷風、黄連鮮毒湯→黄連解毒湯、半夏樸湯→半夏厚朴湯、和済→和剤、甘木→甘草 など）。
 - 決め手のない違い、意味の同じ違いは改めず、校異に記した。
+- 刊本の画像（下の「刊本」）で、底本の字が刊本と違い、入力の誤りと分かった所（籲→吁、致→制、半斤→半両、香谷丸→香殻丸 など）も改めた（根拠は「刊本」）。
 
 ### 照合した資料
 
 - **四庫本**：Kanripo の『仁齋直指』四庫全書文淵閣本（KR3e0045。提要・原序・佘鋟の序・直指26巻・傷寒類書7巻）。清代の写本で、底本とは別の版。句読点なし。
 - **Wikisource 四庫全書本**・**殆知閣本（四庫本の写し、簡体字）**：四庫本の同じ版の入力。二つは同じ入力（区切りの印・字の落とし方が同じ）とみられる。四庫本の入力の誤りを確かめるのに使った。
 - **殆知閣本（方論）**：殆知閣の『仁斋直指方论』（底本と同じ系統の簡体字のテキスト。序〜巻之五の途中まで）。Wikisource の「仁齋直指方論」も同じもの。違いはこの系統の入力・変換の誤り（行の脱け、外字の脱け、頁ごとの見出しの繰り返し）で、校異には記していない。
-- **校異**：2315件。底本と四庫本の違いのすべて（校訂・挿入で採ったものを除く）。大部分は四庫本の処方の書き換え。字体・異体字・句読点・分量の大字（壹・貳）だけの違いは記していない。
-- 刊本の画像とはまだ照合していない。
+- **校異**：2255件。底本と四庫本の違いのすべて（校訂・挿入で採ったものを除く）。大部分は四庫本の処方の書き換え。字体・異体字・句読点・分量の大字（壹・貳）だけの違いは記していない。
+- **刊本**：国立公文書館 内閣文庫の『新刊仁斎直指附遺方論』（明の朱崇正附遺本）の画像。底本と四庫本で字の違う所のうち、決め手のなかった所などを見た（全文の照合はしていない）。この本に『傷寒類書』はない。
 
 ### 近代以降の部分
 
@@ -82,4 +86,4 @@ NN/             巻（00 序・提要、01〜26 巻之一〜二十六、27〜33 
 
 ## English summary
 
-Structured edition of the *Renzhai zhizhi fanglun* (*Renzhai's Direct Guide to Formulas and Discourses*, preface 1264) by Yang Shiying (Song dynasty), with the supplements (*fuyi*) added by Zhu Chongzheng (Ming), based on the Zhongyi jicheng transcription and divided into 542 units. The Siku quanshu abstract, the preface by She Qin (1550) and Yang Shiying's *Shanghan leishu* in 7 juan, which exist only in the Siku quanshu edition, were added from the Kanripo transcription. The text was collated in full against the Siku quanshu (Wenyuange) manuscript edition (Kanripo, Wikisource and Daizhige transcriptions). Textual notes record 211 emendations, 37 supplements and 2315 variants. The printed editions have not yet been checked. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Renzhai zhizhi fanglun* (*Renzhai's Direct Guide to Formulas and Discourses*, preface 1264) by Yang Shiying (Song dynasty), with the supplements (*fuyi*) added by Zhu Chongzheng (Ming), based on the Zhongyi jicheng transcription and divided into 542 units. The Siku quanshu abstract, the preface by She Qin (1550) and Yang Shiying's *Shanghan leishu* in 7 juan, which exist only in the Siku quanshu edition, were added from the Kanripo transcription. The text was collated in full against the Siku quanshu (Wenyuange) manuscript edition (Kanripo, Wikisource and Daizhige transcriptions). Textual notes record 239 emendations, 40 supplements and 2255 variants. Doubtful readings were checked against images of a Ming printed edition (Naikaku Bunko, National Archives of Japan); the text has not been collated in full against it. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
